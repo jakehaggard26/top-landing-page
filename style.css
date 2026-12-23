@@ -1,19 +1,7 @@
 * {
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-}
 
-h1 {
-    color: #F9FAF8;
-    font-size: 24px;
-}
-
-p {
-    color: #F9FAF8;
-}
-
-a {
-    color: #F9FAF8;
-    text-decoration: none;
+    box-sizing: border-box;
 }
 
 button {
@@ -24,6 +12,20 @@ button {
     border-radius: 10%;
     padding: 8px 12px;
 
+}
+
+.hero-container h1 {
+    color: #F9FAF8;
+    font-size: 24px;
+}
+
+.hero-container p {
+    color: #F9FAF8;
+}
+
+.hero-container a {
+    color: #F9FAF8;
+    text-decoration: none;
 }
 
 .hero-container {
@@ -72,4 +74,25 @@ button {
 
 .hero-links a {
     margin: 12px;
+}
+
+.information-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 12px 24px;
+}
+
+.info-card {
+    width: 300px;
+}
+
+.info-card img {
+    border: #3882F6 2px solid;
+    height: 128px;
+    width: 128px;
 }
