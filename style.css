@@ -1,0 +1,75 @@
+* {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: #F9FAF8;
+    font-size: 24px;
+}
+
+p {
+    color: #F9FAF8;
+}
+
+a {
+    color: #F9FAF8;
+    text-decoration: none;
+}
+
+button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 10%;
+    padding: 8px 12px;
+
+}
+
+.hero-container {
+    background-color: #1F2937;
+    height: 400px;
+    padding: 12px 0px 96px 0px;
+
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.hero-message {
+    width: 400px;
+}
+
+.left {
+    display: flex;
+    flex-direction: column;
+}
+
+.left img {
+    height: 64px;
+    width: 64px;
+}
+
+.right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+.right img {
+    width: 300px;
+}
+
+.left, 
+.right {
+    justify-content: space-between;
+}
+
+.hero-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-links a {
+    margin: 12px;
+}
