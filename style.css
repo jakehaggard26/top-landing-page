@@ -8,8 +8,8 @@ button {
     background-color: #3882F6;
     color: #F9FAF8;
     font-size: 12px;
-    font-weight: 700;
-    border-radius: 5%;
+    font-weight: 900;
+    border-radius: 5px;
     padding: 8px 36px;
     border: none;
 
@@ -127,4 +127,25 @@ button {
     align-self: self-end;
     font-weight: 800;
     font-style: normal;
+}
+
+.banner {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.banner .text h4 {
+    margin: 24px 0px 2px 0px;
+}
+
+.banner .text p {
+    margin: 2px 0px 16px 0px;
+}
+
+.banner button {
+    border: #F9FAF8 2px solid;
+    border-radius: 5px;
 }
